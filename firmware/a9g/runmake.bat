@@ -5,6 +5,6 @@
 echo // >> src/fwbuild.c
 
 @cd ../../
-./build.bat mailbox debug
+call build.bat mailbox debug
 
 pause
